@@ -1,0 +1,62 @@
+{
+  "group_id": "GRP-07",
+  "dataset_id": "DS-GRP-07",
+  "dataset_path": "UAS-DATA-QUALITY\\01-ENVIRONMENT\\generated\\GRP-07\\GRP-07_DS-GRP-07.csv",
+  "dataset_canonical_sha256_before": "0d4707acb6522411aa500023454341acb570dbc6a456eae4ce12121f7b5f0ab4",
+  "dataset_canonical_sha256_after": "0d4707acb6522411aa500023454341acb570dbc6a456eae4ce12121f7b5f0ab4",
+  "dataset_immutability_verified": true,
+  "production_warehouse_db_before": {
+    "db_name": "warehouse_db",
+    "staging_total_rows": null,
+    "staging_batch_rows": null,
+    "gold_fct_rows": null,
+    "gold_distinct_txn_ids": null,
+    "gold_agg_rows": null
+  },
+  "production_warehouse_db_after": {
+    "db_name": "warehouse_db",
+    "staging_total_rows": null,
+    "staging_batch_rows": null,
+    "gold_fct_rows": null,
+    "gold_distinct_txn_ids": null,
+    "gold_agg_rows": null
+  },
+  "production_db_untouched": true,
+  "generation_seed": 202607,
+  "reference_time": "2026-11-28T20:00:00Z",
+  "execution_mode": "fullstack",
+  "namespace_prefix": "experiments/fullstack",
+  "planned_runs": 2,
+  "completed_runs": 2,
+  "failed_runs_count": 0,
+  "failed_runs": [],
+  "overall_status": "COMPLETED",
+  "runs": [
+    {
+      "scenario_id": "SCN-E0-BASE",
+      "run_number": 1,
+      "batch_id": "FS-BATCH-GRP-07-SCN-E0-BASE-R01",
+      "status": "COMPLETED",
+      "branch_decision": "VALID",
+      "dag_run_id": "fs_GRP-07_SCN-E0-BASE_r01_20261212T151717",
+      "run_dir": "C:\\Users\\amel\\Downloads\\dpw-modul-14\\member_M1\\results_fullstack\\GRP-07\\SCN-E0-BASE\\run_01"
+    },
+    {
+      "scenario_id": "SCN-E1-ACC",
+      "run_number": 1,
+      "batch_id": "FS-BATCH-GRP-07-SCN-E1-ACC-R01",
+      "status": "COMPLETED",
+      "branch_decision": "VALID",
+      "dag_run_id": "fs_GRP-07_SCN-E1-ACC_r01_20261212T152712",
+      "run_dir": "C:\\Users\\amel\\Downloads\\dpw-modul-14\\member_M1\\results_fullstack\\GRP-07\\SCN-E1-ACC\\run_01"
+    }
+  ],
+  "export_files": {
+    "experiment_results_json": "C:\\Users\\amel\\Downloads\\dpw-modul-14\\member_M1\\results_fullstack\\GRP-07\\experiment_results.json",
+    "experiment_summary_csv": "C:\\Users\\amel\\Downloads\\dpw-modul-14\\member_M1\\results_fullstack\\GRP-07\\experiment_summary.csv",
+    "fullstack_run_summary_json": "C:\\Users\\amel\\Downloads\\dpw-modul-14\\member_M1\\results_fullstack\\GRP-07\\fullstack_run_summary.json",
+    "fullstack_run_summary_csv": "C:\\Users\\amel\\Downloads\\dpw-modul-14\\member_M1\\results_fullstack\\GRP-07\\fullstack_run_summary.csv",
+    "fullstack_comparison_csv": ""
+  },
+  "sha256_manifest": "C:\\Users\\amel\\Downloads\\dpw-modul-14\\member_M1\\results_fullstack\\GRP-07\\fullstack_artifacts.sha256"
+}

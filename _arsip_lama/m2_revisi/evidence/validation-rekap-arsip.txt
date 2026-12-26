@@ -1,0 +1,13 @@
+GRP-07 / M2 | uji coba di laptop M4
+Rekap verifikasi arsip Validation-Boundary
+Sumber: member_M2-uji-coba-final.zip
+Status dibaca dari enam run_manifest.json resmi.
+
+SCN-E1-ACC     R03  COMPLETED
+SCN-E1-ACC     R04  COMPLETED
+SCN-E1-ACC     R05  COMPLETED
+SCN-E2-COMP    R01  COMPLETED
+SCN-E2-COMP    R02  COMPLETED
+SCN-E2-COMP    R03  COMPLETED
+
+Completed=6/6 Failed=0

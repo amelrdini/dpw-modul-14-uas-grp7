@@ -1,0 +1,63 @@
+{
+  "group_id": "GRP-07",
+  "consolidated_at_utc": "2026-12-15T00:12:23Z",
+  "dataset_id": "DS-GRP-07",
+  "dataset_checksum": "0d4707acb6522411aa500023454341acb570dbc6a456eae4ce12121f7b5f0ab4",
+  "experiment_matrix_checksum": "cf06ec774f41582a7cc9f186455bd1dd7b91741fc2bcf469f2a59f803a0f0f69",
+  "validation_runs_count": 25,
+  "fullstack_runs_count": 5,
+  "total_runs_count": 30,
+  "modes_strictly_separated_in_statistics": true,
+  "operators": [
+    {
+      "member_id": "M1",
+      "machine_ids": [
+        "HOST-fbace7b7fd"
+      ],
+      "validation_runs": 7,
+      "fullstack_runs": 2
+    },
+    {
+      "member_id": "M2",
+      "machine_ids": [
+        "HOST-77382f260c",
+        "HOST-9094879203"
+      ],
+      "validation_runs": 6,
+      "fullstack_runs": 1
+    },
+    {
+      "member_id": "M3",
+      "machine_ids": [
+        "HOST-cf7d41eb10"
+      ],
+      "validation_runs": 6,
+      "fullstack_runs": 0
+    },
+    {
+      "member_id": "M4",
+      "machine_ids": [
+        "HOST-77382f260c",
+        "HOST-ba080d8490"
+      ],
+      "validation_runs": 6,
+      "fullstack_runs": 1
+    },
+    {
+      "member_id": "SELF",
+      "machine_ids": [
+        "HOST-cf7d41eb10"
+      ],
+      "validation_runs": 0,
+      "fullstack_runs": 1
+    }
+  ],
+  "validation_output_dir": "C:\\Users\\amel\\Downloads\\dpw-modul-14\\experiments\\results\\GRP-07",
+  "fullstack_output_dir": "C:\\Users\\amel\\Downloads\\dpw-modul-14\\experiments\\results_fullstack\\GRP-07",
+  "artifact_checksums": {
+    "validation_experiment_results_json": "42bef85f79120755ab144570550aa53dce365cbc64d1b080b5d468af7fe898df",
+    "validation_experiment_summary_csv": "40c143568a41a29044734af7dd7687f8c0c9949f1ce3f74f20f78de152a10c3a",
+    "fullstack_experiment_results_json": "6d2f79f3c8b6328c269f06d3aae5e6d66eb1d3d6fb820525d7a72d5eb7e9a304",
+    "fullstack_run_summary_csv": "1a588c21f8bd1a9fd0240b9de1bf900552b8ffef39f0d3083e0f85e0b3eddf98"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "group_id": "GRP-07",
+  "dataset_id": "DS-GRP-07",
+  "generation_timestamp": "2026-12-10T05:02:55Z",
+  "generator_name": "1. Data Source & Ingestion/scripts/generate_csv.py",
+  "generator_version": "canonical-v2-seeded",
+  "generation_seed": 202707,
+  "record_count": 500,
+  "unique_transaction_ids": 500,
+  "source_channels": [
+    "CSV_BATCH"
+  ],
+  "generation_parameters": {
+    "date": "2026-11-28",
+    "records": 500,
+    "seed": 202707
+  },
+  "raw_file_sha256": "60fb0bb6bd54b963c6c7bdb1bfe5962a50aa899cee375e87c85495b0063f0ed4",
+  "canonical_records_sha256": "481cc2d9535d96c560bf1aed3a157803836a991b079aa78fdc33fb0d10de38d2",
+  "reproducibility_status": "DETERMINISTIC_SEEDED",
+  "file_path": "UAS-DATA-QUALITY\\INDIVIDUAL-CHALLENGES\\C04-REPRODUCIBILITY\\run_seedB\\GRP-07_DS-GRP-07.csv"
+}

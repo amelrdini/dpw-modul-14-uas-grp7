@@ -1,0 +1,29 @@
+{
+  "group_id": "GRP-07",
+  "members": [
+    {
+      "nim": "3324600004",
+      "name": "Dhini Fita Amanda"
+    },
+    {
+      "nim": "3324600014",
+      "name": "Zerlina Ardelia Risdafari Sajida"
+    },
+    {
+      "nim": "3324600017",
+      "name": "Shafa Maulida Fauza Dzia"
+    },
+    {
+      "nim": "3324600021",
+      "name": "Amelia Rahmadini"
+    }
+  ],
+  "dataset_id": "DS-GRP-07",
+  "group_date": "2026-11-28",
+  "target_records": 500,
+  "generation_seed": 202707,
+  "seed_policy_note": "generation_seed hanya digunakan untuk membangkitkan Dataset B dan terpisah dari fault_injection_seed pada E0-E4.",
+  "source_channels": [
+    "CSV_BATCH"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "batch_id": "FS-BATCH-GRP-07-SCN-E4-TIME-R01",
+  "experiment_id": "GRP-07-SCN-E4-TIME",
+  "group_id": "GRP-07",
+  "scenario_id": "SCN-E4-TIME",
+  "output_namespace": "experiments/m4-fullstack-attempt04/GRP-07/SCN-E4-TIME/run_01",
+  "db_name": "warehouse_exp_db",
+  "execution_date": "2026-12-14 14:39:09+00:00",
+  "rest_api_records": 0,
+  "csv_batch_records": 500,
+  "kafka_stream_records": 0,
+  "total_input_records": 500,
+  "valid_records": 500,
+  "quarantined_records": 0,
+  "error_rate_percent": 0.0,
+  "branch_decision": "VALID",
+  "valid_s3_key": "experiments/m4-fullstack-attempt04/GRP-07/SCN-E4-TIME/run_01/raw/validated/FS-BATCH-GRP-07-SCN-E4-TIME-R01_valid.json",
+  "quarantine_s3_key": "experiments/m4-fullstack-attempt04/GRP-07/SCN-E4-TIME/run_01/quarantine/invalid_transactions/FS-BATCH-GRP-07-SCN-E4-TIME-R01_quarantined.json",
+  "bronze_path": "s3a://campusflow/experiments/m4-fullstack-attempt04/GRP-07/SCN-E4-TIME/run_01/delta/bronze_canteen_transactions",
+  "silver_path": "s3a://campusflow/experiments/m4-fullstack-attempt04/GRP-07/SCN-E4-TIME/run_01/delta/silver_canteen_transactions",
+  "latest_bronze_commit": "experiments/m4-fullstack-attempt04/GRP-07/SCN-E4-TIME/run_01/delta/bronze_canteen_transactions/_delta_log/00000000000000000000.json",
+  "latest_silver_commit": "experiments/m4-fullstack-attempt04/GRP-07/SCN-E4-TIME/run_01/delta/silver_canteen_transactions/_delta_log/00000000000000000000.json",
+  "spark_steps": [
+    {
+      "step": "ingest_to_bronze",
+      "returncode": 0,
+      "output_tail": "26/12/14 14:40:14 INFO DAGScheduler: Job 9 finished: count at <unknown>:0, took 0.039292 s\n26/12/14 14:40:14 INFO CodeGenerator: Code generated in 6.395694 ms\n26/12/14 14:40:14 INFO CodeGenerator: Code generated in 4.892419 ms\n Current total rows in Delta Bronze: 500\n======================================================================\n JOB COMPLETED: ingest_to_bronze.py finished successfully (0)\n======================================================================\n26/12/14 14:40:14 INFO SparkContext: Invoking stop() from shutdown hook\n26/12/14 14:40:14 INFO SparkContext: SparkContext is stopping with exitCode 0.\n26/12/14 14:40:14 INFO SparkUI: Stopped Spark web UI at http://spark-master:4040\n26/12/14 14:40:14 INFO StandaloneSchedulerBackend: Shutting down all executors\n26/12/14 14:40:14 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Asking each executor to shut down\n26/12/14 14:40:14 INFO MapOutputTrackerMasterEndpoint: MapOutputTrackerMasterEndpoint stopped!\n26/12/14 14:40:14 INFO MemoryStore: MemoryStore cleared\n26/12/14 14:40:14 INFO BlockManager: BlockManager stopped\n26/12/14 14:40:14 INFO BlockManagerMaster: BlockManagerMaster stopped\n26/12/14 14:40:14 INFO OutputCommitCoordinator$OutputCommitCoordinatorEndpoint: OutputCommitCoordinator stopped!\n26/12/14 14:40:14 INFO SparkContext: Successfully stopped SparkContext\n26/12/14 14:40:14 INFO ShutdownHookManager: Shutdown hook called\n26/12/14 14:40:14 INFO ShutdownHookManager: Deleting directory /tmp/spark-ccd2d421-ee58-42e3-bf5b-756089c59c47/pyspark-bfb79f98-763d-4d3a-b050-9fa7ce81e187\n26/12/14 14:40:14 INFO ShutdownHookManager: Deleting directory /tmp/spark-ccd2d421-ee58-42e3-bf5b-756089c59c47\n26/12/14 14:40:14 INFO ShutdownHookManager: Deleting directory /tmp/spark-384e14f3-da10-4e14-b5db-f336055ab76b\n26/12/14 14:40:14 INFO MetricsSystemImpl: Stopping s3a-file-system metrics system...\n26/12/14 14:40:14 INFO MetricsSystemImpl: s3a-file-system metrics system stopped.\n26/12/14 14:40:14 INFO MetricsSystemImpl: s3a-file-system metrics system shutdown complete."
+    },
+    {
+      "step": "transform_to_silver",
+      "returncode": 0,
+      "output_tail": "26/12/14 14:41:01 INFO TaskSchedulerImpl: Killing all running tasks in stage 40: Stage finished\n26/12/14 14:41:01 INFO DAGScheduler: Job 23 finished: count at <unknown>:0, took 0.039205 s\n26/12/14 14:41:01 INFO CodeGenerator: Code generated in 3.649427 ms\n Latest Silver Version      : 0 (WRITE)\n======================================================================\n JOB COMPLETED: transform_to_silver.py finished successfully (0)\n======================================================================\n26/12/14 14:41:01 INFO SparkContext: Invoking stop() from shutdown hook\n26/12/14 14:41:01 INFO SparkContext: SparkContext is stopping with exitCode 0.\n26/12/14 14:41:01 INFO SparkUI: Stopped Spark web UI at http://spark-master:4040\n26/12/14 14:41:01 INFO StandaloneSchedulerBackend: Shutting down all executors\n26/12/14 14:41:01 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Asking each executor to shut down\n26/12/14 14:41:02 INFO MapOutputTrackerMasterEndpoint: MapOutputTrackerMasterEndpoint stopped!\n26/12/14 14:41:02 INFO MemoryStore: MemoryStore cleared\n26/12/14 14:41:02 INFO BlockManager: BlockManager stopped\n26/12/14 14:41:02 INFO BlockManagerMaster: BlockManagerMaster stopped\n26/12/14 14:41:02 INFO OutputCommitCoordinator$OutputCommitCoordinatorEndpoint: OutputCommitCoordinator stopped!\n26/12/14 14:41:02 INFO SparkContext: Successfully stopped SparkContext\n26/12/14 14:41:02 INFO ShutdownHookManager: Shutdown hook called\n26/12/14 14:41:02 INFO ShutdownHookManager: Deleting directory /tmp/spark-fba169b1-f079-446b-a586-7a7a76152916/pyspark-b507d7d2-1ead-4fd7-a162-4b41ae98a203\n26/12/14 14:41:02 INFO ShutdownHookManager: Deleting directory /tmp/spark-65551818-4644-4b4c-bf8e-fc91326b547f\n26/12/14 14:41:02 INFO ShutdownHookManager: Deleting directory /tmp/spark-fba169b1-f079-446b-a586-7a7a76152916\n26/12/14 14:41:02 INFO MetricsSystemImpl: Stopping s3a-file-system metrics system...\n26/12/14 14:41:02 INFO MetricsSystemImpl: s3a-file-system metrics system stopped.\n26/12/14 14:41:02 INFO MetricsSystemImpl: s3a-file-system metrics system shutdown complete."
+    },
+    {
+      "step": "load_silver_to_warehouse",
+      "returncode": 0,
+      "output_tail": "   Source Silver Rows Read : 473\n   Rows Staged             : 473\n   Target Rows Before Load : 0\n   Target Rows After Load  : 473\n   Net New Rows Inserted   : 473\n   Execution Status        : SUCCESS (0)\n===========================================================================\n26/12/14 14:41:39 INFO SparkContext: Invoking stop() from shutdown hook\n26/12/14 14:41:39 INFO SparkContext: SparkContext is stopping with exitCode 0.\n26/12/14 14:41:39 INFO SparkUI: Stopped Spark web UI at http://spark-master:4040\n26/12/14 14:41:39 INFO StandaloneSchedulerBackend: Shutting down all executors\n26/12/14 14:41:39 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Asking each executor to shut down\n26/12/14 14:41:39 INFO MapOutputTrackerMasterEndpoint: MapOutputTrackerMasterEndpoint stopped!\n26/12/14 14:41:39 INFO MemoryStore: MemoryStore cleared\n26/12/14 14:41:39 INFO BlockManager: BlockManager stopped\n26/12/14 14:41:39 INFO BlockManagerMaster: BlockManagerMaster stopped\n26/12/14 14:41:39 INFO OutputCommitCoordinator$OutputCommitCoordinatorEndpoint: OutputCommitCoordinator stopped!\n26/12/14 14:41:39 INFO SparkContext: Successfully stopped SparkContext\n26/12/14 14:41:39 INFO ShutdownHookManager: Shutdown hook called\n26/12/14 14:41:39 INFO ShutdownHookManager: Deleting directory /tmp/spark-5fd9f271-9431-4a8b-b820-6f90dc13f7e0/pyspark-f3c81bd9-9022-4640-adac-f00ae184b3f8\n26/12/14 14:41:39 INFO ShutdownHookManager: Deleting directory /tmp/spark-5fd9f271-9431-4a8b-b820-6f90dc13f7e0\n26/12/14 14:41:39 INFO ShutdownHookManager: Deleting directory /tmp/spark-a1dc1b0d-ac4b-440d-9311-a9b198b95b89\n26/12/14 14:41:39 INFO MetricsSystemImpl: Stopping s3a-file-system metrics system...\n26/12/14 14:41:39 INFO MetricsSystemImpl: s3a-file-system metrics system stopped.\n26/12/14 14:41:39 INFO MetricsSystemImpl: s3a-file-system metrics system shutdown complete."
+    }
+  ],
+  "spark_status": "SUCCESS",
+  "dbt_models_status": "SUCCESS",
+  "dbt_run_summary": {
+    "fail": 0,
+    "pass": 7,
+    "warn": 0,
+    "error": 0,
+    "total": 7,
+    "skipped": 0,
+    "failed_nodes": []
+  },
+  "data_quality_status": "PASSED",
+  "dbt_test_summary": {
+    "fail": 0,
+    "pass": 57,
+    "warn": 0,
+    "error": 0,
+    "total": 57,
+    "skipped": 0,
+    "failed_nodes": []
+  },
+  "completed_at": "2026-12-14T14:42:15.909563+00:00",
+  "pipeline_result": "SUCCESS"
+}

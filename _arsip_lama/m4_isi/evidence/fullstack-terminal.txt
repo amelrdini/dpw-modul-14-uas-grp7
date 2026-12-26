@@ -1,0 +1,8 @@
+Linux runner sha256:a8d9d19c563c768b2bc605ef26440f28a9164ea886064e99c599b057432ff572; Python from existing image, project read-only; Windows awake request: True.
+Scope: official GRP-07 dataset, M4 Full-Stack E4 R01, fresh namespace attempt-04.
+[FULLSTACK RUN] SCN-E4-TIME run_01 triggering Airflow (fs_GRP-07_SCN-E4-TIME_r01_20261214T143909)...
+[FULLSTACK DONE] SCN-E4-TIME run_01 airflow_state=success dur=186.933s valid=500 quar=0
+[FULLSTACK COMPLETED] Group=GRP-07 Completed=1/1 Failed=0 ProdDBUntouched=True
+  Summary CSV  : /m4/results_fullstack/GRP-07/fullstack_run_summary.csv
+  Manifest JSON: /m4/results_fullstack/GRP-07/experiment_results.json
+Runner exit: 0

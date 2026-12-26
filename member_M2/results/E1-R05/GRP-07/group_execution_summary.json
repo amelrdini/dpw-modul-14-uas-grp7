@@ -1,0 +1,32 @@
+{
+  "group_id": "GRP-07",
+  "dataset_id": "DS-GRP-07",
+  "dataset_path": "C:\\Users\\Lenovo\\OneDrive - Politeknik Elektronika Negeri Surabaya\\SDT\\SEM 5\\DATA PREPOCESSING WORKFLOW\\M14-UAS\\materi-dari-ketua-kelompok\\GRP-07_DS-GRP-07.csv",
+  "dataset_raw_sha256_before": "ec0550495517229b2146609fe795fdd160a8a617a5e1bc56886d09ad2c0bc5c4",
+  "dataset_raw_sha256_after": "ec0550495517229b2146609fe795fdd160a8a617a5e1bc56886d09ad2c0bc5c4",
+  "dataset_canonical_sha256_before": "0d4707acb6522411aa500023454341acb570dbc6a456eae4ce12121f7b5f0ab4",
+  "dataset_canonical_sha256_after": "0d4707acb6522411aa500023454341acb570dbc6a456eae4ce12121f7b5f0ab4",
+  "dataset_immutability_verified": true,
+  "generation_seed": 202607,
+  "reference_time": "2026-11-28T20:00:00Z",
+  "reference_time_basis": "derived_from_dataset_date(2026-11-28T20:00:00Z)",
+  "execution_mode": "validation",
+  "planned_runs": 1,
+  "completed_runs": 1,
+  "failed_runs_count": 0,
+  "failed_runs": [],
+  "overall_status": "COMPLETED",
+  "runs": [
+    {
+      "scenario_id": "SCN-E1-ACC",
+      "run_number": 5,
+      "batch_id": "BATCH-GRP-07-SCN-E1-ACC-R05",
+      "status": "COMPLETED",
+      "run_dir": "C:\\Users\\Lenovo\\OneDrive - Politeknik Elektronika Negeri Surabaya\\SDT\\SEM 5\\DATA PREPOCESSING WORKFLOW\\M14-UAS\\member_M2\\uji-coba\\results\\E1-R05\\GRP-07\\SCN-E1-ACC\\run_05"
+    }
+  ],
+  "export_files": {
+    "experiment_results_json": "C:\\Users\\Lenovo\\OneDrive - Politeknik Elektronika Negeri Surabaya\\SDT\\SEM 5\\DATA PREPOCESSING WORKFLOW\\M14-UAS\\member_M2\\uji-coba\\results\\E1-R05\\GRP-07\\experiment_results.json",
+    "experiment_summary_csv": "C:\\Users\\Lenovo\\OneDrive - Politeknik Elektronika Negeri Surabaya\\SDT\\SEM 5\\DATA PREPOCESSING WORKFLOW\\M14-UAS\\member_M2\\uji-coba\\results\\E1-R05\\GRP-07\\experiment_summary.csv"
+  }
+}

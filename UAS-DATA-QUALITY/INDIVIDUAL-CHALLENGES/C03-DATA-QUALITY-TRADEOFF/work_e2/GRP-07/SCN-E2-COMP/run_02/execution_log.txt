@@ -1,0 +1,7 @@
+[2026-12-10T09:16:28Z] START GRP-07-SCN-E2-COMP run=2 batch_id=BATCH-GRP-07-SCN-E2-COMP-R02
+  dataset_id=DS-GRP-07 canonical_sha256=0d4707acb6522411aa500023454341acb570dbc6a456eae4ce12121f7b5f0ab4 generation_seed=202607
+  fault_injection_seed=1316784256 reference_time=2026-11-28T20:00:00Z (derived_from_dataset_date(2026-11-28T20:00:00Z))
+  resume_check=run_not_started
+  injected: output_count=478 omitted=22 by_type={"E2_MISSING_FIELD": 20, "E2_MISSING_VALUE": 33, "E2_RECORD_OMISSION": 22}
+  metrics: valid=425 quar=53 conservation=True evaluation_valid=True status=COMPLETED
+[2026-12-10T09:16:28Z] END COMPLETED

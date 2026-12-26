@@ -1,0 +1,5 @@
+Airflow run fs_GRP-07_SCN-E4-TIME_r01_20261214T143909
+Warehouse production fingerprint, ordered row_to_json joined with LF
+gold|238|265fe5c8c37ad7f57686b364b853596a
+staging|238|709eb3d85b3dfd8de7175118dc72873d
+Both fingerprints match the historical baseline.
